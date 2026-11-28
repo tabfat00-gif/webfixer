@@ -574,6 +574,15 @@ h1 {
   font-size: 0.86rem;
 }
 
+.service-card .service-cta {
+  margin-top: 18px;
+  align-self: flex-start;
+}
+
+.demo-body .demo-link {
+  margin-top: 16px;
+}
+
 /* Process */
 
 .steps-grid {

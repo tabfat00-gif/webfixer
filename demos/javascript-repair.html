@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive JavaScript filter demonstration.">
+  <title>JavaScript Interaction Demo | WebFixer</title>
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../index.html">Web<span>Fixer</span> / Demo 02</a>
+      <a class="back-link" href="../index.html#work">Back to portfolio</a>
+    </div>
+  </header>
+  <main class="container">
+    <p class="eyebrow">JavaScript interaction demonstration</p>
+    <h1>Find the right item with a working filter.</h1>
+    <p class="lead">Select a category below. The list updates instantly without reloading the page.</p>
+    <section class="hero-panel" aria-labelledby="filter-title">
+      <h2 id="filter-title">Sample resource library</h2>
+      <div class="filter-row" role="group" aria-label="Filter resources">
+        <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-button" type="button" data-filter="design" aria-pressed="false">Design</button>
+        <button class="filter-button" type="button" data-filter="code" aria-pressed="false">Code</button>
+        <button class="filter-button" type="button" data-filter="content" aria-pressed="false">Content</button>
+      </div>
+      <p id="filter-status" class="lead" role="status" aria-live="polite">Showing all 6 items.</p>
+      <div class="demo-grid" id="resource-list">
+        <article class="demo-card demo-item" data-category="design"><h3>Color guide</h3><p>Design · A sample color reference.</p></article>
+        <article class="demo-card demo-item" data-category="code"><h3>HTML checklist</h3><p>Code · A sample markup checklist.</p></article>
+        <article class="demo-card demo-item" data-category="content"><h3>Writing guide</h3><p>Content · A sample content outline.</p></article>
+        <article class="demo-card demo-item" data-category="design"><h3>Layout notes</h3><p>Design · A sample spacing reference.</p></article>
+        <article class="demo-card demo-item" data-category="code"><h3>JavaScript tips</h3><p>Code · A sample debugging reference.</p></article>
+        <article class="demo-card demo-item" data-category="content"><h3>Page structure</h3><p>Content · A sample page planning guide.</p></article>
+      </div>
+    </section>
+    <p class="demo-note"><strong>Try it:</strong> Choose Design, Code or Content to filter the cards. Choose All to reset the list.</p>
+    <p class="demo-note"><strong>Demo notice:</strong> This is a small, self-contained interaction example created for WebFixer.</p>
+  </main>
+  <footer><div class="container">WebFixer demonstration project · Demo content only</div></footer>
+</body>
+</html>
