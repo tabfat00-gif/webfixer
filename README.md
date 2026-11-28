@@ -31,7 +31,7 @@ Then visit `http://localhost:8000`.
 
 ## What still needs configuration before publishing
 
-1. **Pricing.** The amounts shown are illustrative starting prices in USD. Replace them with your real rates before launch and remove the pricing note if it no longer applies.
+1. **Pricing.** The pricing section currently shows custom quotes. If you later want published starting rates, update the pricing cards and the note above them.
 
 2. **Business and legal details.** Add your real business name, registered details, privacy policy, terms and copyright information as needed. No credentials, testimonials or completed client projects are claimed on this page.
 
@@ -41,10 +41,12 @@ Then visit `http://localhost:8000`.
 
 ## Testing performed
 
-The HTML structure, internal references, CSS variables, brace balance and JavaScript syntax were checked statically. The page was also opened in headless Chromium at desktop (1280 px), tablet (800 px) and mobile (500 px) widths: the responsive layouts rendered without horizontal overflow, the mobile menu opened and closed correctly, placeholder notices appeared, invalid and valid form paths behaved as intended, and no JavaScript console errors were reported.
+- `node --check script.js` passed.
+- The form script was executed in Node with a DOM shim: 19 checks passed for invalid-field messages, first-field focus, the valid submission path, the mailto recipient, the prepared subject and body (name, email, website URL, service and issue description), optional and absolute website URLs, and the wording that nothing is sent automatically.
+- Static checks confirmed that both mailto links in `index.html` point to bexosit@gmail.com, no WhatsApp control or placeholder text remains in the page, and CSS/JavaScript delimiters are balanced.
 
-Screen-reader testing, real-device cross-browser testing and backend delivery testing still need to be done after configuration.
+Screen-reader testing and real-device cross-browser testing still need to be done. Delivery happens in the visitor's own email application; there is no backend to test.
 
 ## Notes
 
-No deployment was performed, no external services were contacted, and no secrets or credentials are included in this project.
+No deployment was performed, the website itself contacts no external services, and no secrets or credentials are included in this project.
